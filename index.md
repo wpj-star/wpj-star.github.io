@@ -1,8 +1,3 @@
----
-layout: home
-title: 首页
-list_title: 最新文章
----
 
 # 👋 你好，我是 Pence
 
