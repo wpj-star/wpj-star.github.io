@@ -1,0 +1,33 @@
+# 博客基本信息
+title: 鹏举的运维笔记
+description: 记录技术实践，分享运维经验，见证个人成长
+author: 王鹏举
+
+# 博客访问地址
+url: "https://wpj-star.github.io"
+baseurl: ""
+
+# 博客主题
+theme: minima
+
+# 语言及时间
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# Markdown 解析器
+markdown: kramdown
+
+# 文章链接格式
+permalink: /posts/:title/
+
+# 每页文章数量
+paginate: 10
+
+# 日期显示格式
+minima:
+  date_format: "%Y-%m-%d"
+
+# RSS 订阅
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
